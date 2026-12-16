@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 近防系统-高级防御塔 -->
-  <CIWS_HPJAB.label>近防系统-高级防御塔</CIWS_HPJAB.label>
-  <!-- EN: 对防御塔进行改造，现在可以建造H/PJ-A-2型高级防御塔。 -->
-  <CIWS_HPJAB.description>对防御塔进行改造，现在可以建造H/PJ-A-2型高级防御塔。</CIWS_HPJAB.description>
+  <!-- EN: CIWS - advanced defense tower -->
+  <CIWS_HPJAB.label>CIWS - advanced defense tower</CIWS_HPJAB.label>
+  <!-- EN: The H/PJ-A-2 advanced defense tower can now be built for the remolding of the defense tower. -->
+  <CIWS_HPJAB.description>The H/PJ-A-2 advanced defense tower can now be built for the remolding of the defense tower.</CIWS_HPJAB.description>
 </LanguageData>

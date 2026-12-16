@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS1130A</defName>
-    <label>H/PJ-A型末端防御塔</label>
+    <label>H/PJ-A Terminal defense tower</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretA</texPath>
@@ -70,7 +70,7 @@
         <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
       </li>
     </comps>
-    <description>H/PJ-1130A自动末端武器系统，殖民地的最后一层防御。</description>
+    <description>H/PJ-1130A automatic terminal weapon system, the last layer of defense in the colonies.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -103,7 +103,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_30mmapc</defName>
-    <label>三十毫米被帽穿甲弹</label>
+    <label>30mmAPC</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -120,13 +120,13 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>HPJ_14A</defName>
-    <label>H/PJ-14A型舰炮</label>
+    <label>H/PJ-14A type naval gun</label>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretA_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <menuHidden>true</menuHidden>
-    <description>H/PJ-14A型舰炮。</description>
+    <description>H/PJ-14A type naval gun.</description>
     <soundInteract>Interact_Rifle</soundInteract>
     <!--<canBeSpawningInventory>false</canBeSpawningInventory>-->
     <tradeability>None</tradeability>
@@ -165,7 +165,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS1130AB</defName>
-    <label>H/PJ-A-2型高级防御塔</label>
+    <label>H/PJ-A-2 advanced defense tower</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretAB</texPath>
@@ -227,7 +227,7 @@
         <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
       </li>
     </comps>
-    <description>H/PJ-1130A-2高级自动武器系统，升级了火控系统，射程大幅度提升，更换伤害更高的脱壳穿甲弹。</description>
+    <description>H/PJ-1130A-2 advanced automatic weapon system, upgrade the fire control system, a large range of range promotion, the replacement of a more harmful shell piercing projectile.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -315,7 +315,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_30mmapcr</defName>
-    <label>三十毫米硬芯穿甲弹</label>
+    <label>30mmAPCR</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -332,13 +332,13 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>HPJ_14AB</defName>
-    <label>H/PJ-14A-2型舰炮</label>
+    <label>H/PJ-14A-2 type naval gun</label>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretAB_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <menuHidden>true</menuHidden>
-    <description>H/PJ-14A-2型舰炮。</description>
+    <description>H/PJ-14A-2 type naval gun.</description>
     <soundInteract>Interact_Rifle</soundInteract>
     <!--<canBeSpawningInventory>false</canBeSpawningInventory>-->
     <tradeability>None</tradeability>
@@ -377,7 +377,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS1130B</defName>
-    <label>H/PJ-B型自动防御塔</label>
+    <label>H/PJ-B automatic defense tower</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretB</texPath>
@@ -442,7 +442,7 @@
         <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
       </li>
     </comps>
-    <description>H/PJ-1130B自动武器系统，可以自动消灭任何目标。</description>
+    <description>H/PJ-1130B automatic weapon system, can automatically eliminate any target.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -531,7 +531,7 @@
   </ThingDef>  -->
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_23mmapc</defName>
-    <label>二十三毫米被帽穿甲弹</label>
+    <label>23mmAPC</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -548,13 +548,13 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>HPJ_14B</defName>
-    <label>H/PJ-14B型火炮</label>
+    <label>H/PJ-14B type artillery</label>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretB_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <menuHidden>true</menuHidden>
-    <description>H/PJ-14B型火炮。</description>
+    <description>H/PJ-14B type artillery.</description>
     <soundInteract>Interact_Rifle</soundInteract>
     <!--<canBeSpawningInventory>false</canBeSpawningInventory>-->
     <tradeability>None</tradeability>
@@ -593,7 +593,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS1130C</defName>
-    <label>H/PJ-C型火箭塔</label>
+    <label>H/PJ-C type rocket tower</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretC</texPath>
@@ -653,7 +653,7 @@
         <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
       </li>
     </comps>
-    <description>H/PJ-1130C手动火箭发射塔，发射火箭弹消灭敌人。</description>
+    <description>The H/PJ-1130C manual rocket launches the tower to launch a rocket to kill the enemy.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -686,7 +686,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_Huoyan</defName>
-    <label>四十毫米火箭弹</label>
+    <label>40mm rocket</label>
     <graphicData>
       <texPath>Things/Projectile/Rocket_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -706,13 +706,13 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>HPJ_14C</defName>
-    <label>H/PJ-14C型火箭筒</label>
+    <label>H/PJ-14C type rocket</label>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretC_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <menuHidden>true</menuHidden>
-    <description>H/PJ-14C型火箭筒。</description>
+    <description>H/PJ-14C type rocket.</description>
     <!--<canBeSpawningInventory>false</canBeSpawningInventory>-->
     <tradeability>None</tradeability>
     <destroyOnDrop>true</destroyOnDrop>
@@ -752,7 +752,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS1130D</defName>
-    <label>H/PJ-D远程防御塔</label>
+    <label>H/PJ-D long-range defense tower</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretD</texPath>
@@ -814,7 +814,7 @@
         <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
       </li>
     </comps>
-    <description>H/PJ-1130D远程防御塔，用于狙杀数量较少的敌人精英。</description>
+    <description>H/PJ-1130D long-range tower, for a small number of elite enemy strike.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -847,7 +847,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_Yuancheng</defName>
-    <label>底排增程弹</label>
+    <label>Bottom row increase projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -864,13 +864,13 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>HPJ_14D</defName>
-    <label>H/PJ-14D型远程火炮</label>
+    <label>H/PJ-14D type long range artillery</label>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretD_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <menuHidden>true</menuHidden>
-    <description>H/PJ-14D型远程火炮。</description>
+    <description>Type H/PJ-14D long range artillery.</description>
     <soundInteract>Interact_Rifle</soundInteract>
     <!--<canBeSpawningInventory>false</canBeSpawningInventory>-->
     <tradeability>None</tradeability>
@@ -909,7 +909,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS1130F</defName>
-    <label>H/PJ-F型火焰防御塔</label>
+    <label>H/PJ-F Type Flame Defense Tower</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretF</texPath>
@@ -974,7 +974,7 @@
         <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
       </li>
     </comps>
-    <description>H/PJ-1130F自动火焰防御系统，可以自动消灭任何目标。</description>
+    <description>The H/PJ-1130F Automatic Fire Defense System can automatically eliminate any target.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -1003,7 +1003,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_CIWSIncendiary</defName>
-    <label>燃烧弹</label>
+    <label>Incendiary Bomb</label>
     <graphicData>
       <texPath>Things/Projectile/Rocket_Big</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1025,13 +1025,13 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>HPJ_14F</defName>
-    <label>H/PJ-14F型火炮</label>
+    <label>H/PJ-14F-type cannon</label>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretF_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <menuHidden>true</menuHidden>
-    <description>H/PJ-14F型火炮。</description>
+    <description>H/PJ-14F-type cannon.</description>
     <soundInteract>Interact_Rifle</soundInteract>
     <!--<canBeSpawningInventory>false</canBeSpawningInventory>-->
     <tradeability>None</tradeability>
@@ -1072,7 +1072,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS1130M</defName>
-    <label>H/PJ-M型麻醉防御塔</label>
+    <label>H/PJ-M Anesthesia Defense Turret</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretM</texPath>
@@ -1137,7 +1137,7 @@
         <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
       </li>
     </comps>
-    <description>H/PJ-1130M自动麻醉防御系统，自动麻醉任何敌人。</description>
+    <description>H/PJ-1130M Automatic Anesthesia Defense System: Automatically anesthetizes any enemy.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -1166,7 +1166,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_CIWSAnesthetic</defName>
-    <label>麻醉针</label>
+    <label>Anesthetic Syringe</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1183,13 +1183,13 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>HPJ_14M</defName>
-    <label>H/PJ-14M型火炮</label>
+    <label>H/PJ-14M-type cannon</label>
     <graphicData>
       <texPath>CIWS/Building/Security/TurretM_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <menuHidden>true</menuHidden>
-    <description>H/PJ-14M型火炮。</description>
+    <description>H/PJ-14M-type cannon.</description>
     <soundInteract>Interact_Rifle</soundInteract>
     <tradeability>None</tradeability>
     <destroyOnDrop>true</destroyOnDrop>

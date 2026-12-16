@@ -3,8 +3,8 @@
   <!--================================ Tier 2: Non-electric ====================================-->
   <ResearchProjectDef>
     <defName>CIWS_HPJAB</defName>
-    <label>近防系统-高级防御塔</label>
-    <description>对防御塔进行改造，现在可以建造H/PJ-A-2型高级防御塔。</description>
+    <label>CIWS - advanced defense tower</label>
+    <description>The H/PJ-A-2 advanced defense tower can now be built for the remolding of the defense tower.</description>
     <baseCost>5000</baseCost>
     <techLevel>Industrial</techLevel>
     <prerequisites>

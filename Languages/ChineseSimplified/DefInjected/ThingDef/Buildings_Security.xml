@@ -223,4 +223,39 @@
   <!-- EN: H/PJ-14M型火炮。 -->
   <HPJ_14M.description>H/PJ-14M型火炮。</HPJ_14M.description>
   <HPJ_14M.verbs.CIWSAnesthetic.label>H/PJ-14M型火炮</HPJ_14M.verbs.CIWSAnesthetic.label>
+  <!-- EN: 23mmAPC -->
+  <!-- EN: 30mmAPC -->
+  <!-- EN: 30mmAPCR -->
+  <!-- EN: Anesthetic Syringe -->
+  <!-- EN: Incendiary Bomb -->
+  <!-- EN: 40mm rocket -->
+  <!-- EN: Bottom row increase projectile -->
+  <!-- EN: H/PJ-A Terminal defense tower -->
+  <!-- EN: H/PJ-1130A automatic terminal weapon system, the last layer of defense in the colonies. -->
+  <!-- EN: H/PJ-A-2 advanced defense tower -->
+  <!-- EN: H/PJ-1130A-2 advanced automatic weapon system, upgrade the fire control system, a large range of range promotion, the replacement of a more harmful shell piercing projectile. -->
+  <!-- EN: H/PJ-B automatic defense tower -->
+  <!-- EN: H/PJ-1130B automatic weapon system, can automatically eliminate any target. -->
+  <!-- EN: H/PJ-C type rocket tower -->
+  <!-- EN: The H/PJ-1130C manual rocket launches the tower to launch a rocket to kill the enemy. -->
+  <!-- EN: H/PJ-D long-range defense tower -->
+  <!-- EN: H/PJ-1130D long-range tower, for a small number of elite enemy strike. -->
+  <!-- EN: H/PJ-F Type Flame Defense Tower -->
+  <!-- EN: The H/PJ-1130F Automatic Fire Defense System can automatically eliminate any target. -->
+  <!-- EN: H/PJ-M Anesthesia Defense Turret -->
+  <!-- EN: H/PJ-1130M Automatic Anesthesia Defense System: Automatically anesthetizes any enemy. -->
+  <!-- EN: H/PJ-14A type naval gun -->
+  <!-- EN: H/PJ-14A type naval gun. -->
+  <!-- EN: H/PJ-14A-2 type naval gun -->
+  <!-- EN: H/PJ-14A-2 type naval gun. -->
+  <!-- EN: H/PJ-14B type artillery -->
+  <!-- EN: H/PJ-14B type artillery. -->
+  <!-- EN: H/PJ-14C type rocket -->
+  <!-- EN: H/PJ-14C type rocket. -->
+  <!-- EN: H/PJ-14D type long range artillery -->
+  <!-- EN: Type H/PJ-14D long range artillery. -->
+  <!-- EN: H/PJ-14F-type cannon -->
+  <!-- EN: H/PJ-14F-type cannon. -->
+  <!-- EN: H/PJ-14M-type cannon -->
+  <!-- EN: H/PJ-14M-type cannon. -->
 </LanguageData>

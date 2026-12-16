@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="Wall" Name="NvWall">
     <defName>WallCIWS</defName>
-    <label>女墙</label>
-    <description>防御用的女墙，不可通过，掩护射击。</description>
+    <label>crownnatural</label>
+    <description>Defensive crownnatural, cannot pass, covering fire.</description>
     <graphicData>
       <texPath>CIWS/Building/Linked/WallCIWS_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -36,8 +36,8 @@
   </ThingDef>
   <ThingDef ParentName="Wall" Name="FangdanWall">
     <defName>CIWS_WallFangdan</defName>
-    <label>防弹墙</label>
-    <description>经过特殊工艺处理的材料建造的墙壁，对各种飞矢类攻击防御效果突出。</description>
+    <label>bullet proof wall</label>
+    <description>The walls built by the specially processed materials are prominent in the defense of various flying attacks.</description>
     <statBases>
       <MaxHitPoints>450</MaxHitPoints>
       <WorkToBuild>300</WorkToBuild>
@@ -69,8 +69,8 @@
   </ThingDef>
   <ThingDef ParentName="Wall" Name="AnquanWall">
     <defName>CIWS_WallAnquan</defName>
-    <label>你的墙</label>
-    <description>能够防御各种攻击的墙壁，昂贵但安全。</description>
+    <label>your wall</label>
+    <description>The walls that can defend against all kinds of attacks are expensive but safe.</description>
     <uiIconPath>CIWS/Building/Linked/WallSmoothCIWS_MenuIcon</uiIconPath>
     <statBases>
       <MaxHitPoints>1350</MaxHitPoints>

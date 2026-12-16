@@ -2,10 +2,10 @@
 <Defs>
   <ThingDef ParentName="BuildingBase" Name="NvWall">
     <defName>WallCIWS</defName>
-    <label>女墙</label>
+    <label>crownnatural</label>
     <thingClass>Building</thingClass>
     <category>Building</category>
-    <description>防御用的女墙，不可通过，掩护射击。</description>
+    <description>Defensive crownnatural, cannot pass, covering fire.</description>
     <graphicData>
       <texPath>CIWS/Building/Linked/WallCIWS_Atlas</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -72,10 +72,10 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase" Name="FangdanWall">
     <defName>CIWS_WallFangdan</defName>
-    <label>防弹墙</label>
+    <label>bullet proof wall</label>
     <thingClass>Building</thingClass>
     <category>Building</category>
-    <description>经过特殊工艺处理的材料建造的墙壁，对各种飞矢类攻击防御效果突出。</description>
+    <description>The walls built by the specially processed materials are prominent in the defense of various flying attacks.</description>
     <graphicData>
       <texPath>Things/Building/Linked/Wall</texPath>
       <graphicClass>Graphic_Appearances</graphicClass>
@@ -149,10 +149,10 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase" Name="AnquanWall">
     <defName>CIWS_WallAnquan</defName>
-    <label>你的墙</label>
+    <label>your wall</label>
     <thingClass>Building</thingClass>
     <category>Building</category>
-    <description>能够防御各种攻击的墙壁，昂贵但安全。</description>
+    <description>The walls that can defend against all kinds of attacks are expensive but safe.</description>
     <graphicData>
       <texPath>Things/Building/Linked/Wall</texPath>
       <graphicClass>Graphic_Appearances</graphicClass>
